@@ -1,0 +1,32 @@
+# IDE
+.idea/
+.vscode/
+
+# Java
+target/
+*.class
+*.jar
+
+# Node
+node_modules/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+*.local
+
+# Docker/database data
+data/
+volumes/
+mysql_data/
+postgres_data/
+redis_data/
+minio_data/
+
+# Raw exported pages
+docs/*_raw.html
